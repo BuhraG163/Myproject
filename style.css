@@ -1,0 +1,9 @@
+/* Можно оставить пустым, если Bootstrap достаточно, но добавим пару правок */
+#emptyMessage {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
